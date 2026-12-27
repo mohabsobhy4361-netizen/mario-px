@@ -1,0 +1,13 @@
+:root{--cols:150;--rows:170;--cell:5px}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1b1b1f}
+.portrait{display:grid;grid-template-columns:repeat(var(--cols),var(--cell));grid-template-rows:repeat(var(--rows),var(--cell));box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.portrait i{display:block;width:var(--cell);height:var(--cell)}
+.c0{background:#f0aa78}
+.c1{background:#ffc8a0}
+.c2{background:#c8825a}
+.c3{background:#5a9650}
+.c4{background:#6e3c1e}
+.c5{background:#141419}
+.c6{background:#000000}
+.c7{background:#ffffff}
+.c8{background:#96c8ff}
